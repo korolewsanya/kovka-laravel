@@ -101,7 +101,7 @@
 
 - 🌐 **Сайт (витрина):** [https://kovka-laravel.itsanek.ru](https://kovka-laravel.itsanek.ru)
 - 🌐 **Админка/CRM:** [https://kovka-laravel.itsanek.ru/admin](https://kovka-laravel.itsanek.ru/admin)
-- 📱 **RuStore:** [ссылка на приложение](https://www.rustore.ru/catalog/app/com.example.kovka)
+- 📱 **RuStore:** [https://www.rustore.ru/catalog/app/com.example.kovka](https://www.rustore.ru/catalog/app/com.example.kovka)
 - 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-laravel-android
 
 #### 🔑 Единый доступ для тестирования

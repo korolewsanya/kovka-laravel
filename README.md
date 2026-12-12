@@ -1,4 +1,4 @@
-# 🚀 ПРОЕКТ-ПОРТФОЛИО: "КОВКА" — Интернет-магазин кованых изделий с админкой и CRM
+# 🚀 Интернет-магазин кованых изделий с админкой и CRM  
 
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
@@ -15,19 +15,27 @@
 ---
 
 ### 📊 Статус проекта:
-✅ **Демонстрационный сервер** — проект развернут и доступен онлайн  
-✅ **RuStore** — мобильное приложение опубликовано для портфолио  
-✅ **Полный функционал** — все модули работают (CRM, API, админка)  
-✅ **Готов к внедрению** — может быть адаптирован для реального бизнеса
+✅ Сайт с админкой и CRM установлены на **хостинге** и доступны онлайн  
+✅ Мобильное приложение опубликовано в **RuStore**   
+✅ **Готов к внедрению** — может быть адаптирован для реального бизнеса  
 
 ---
 
-### 🎯 Что сделано:
-- Полноценный интернет-магазин (каталог, заказы, корзина)
-- Админ-панель + CRM для управления бизнесом (Filament 5)
-- Мобильное приложение-админка на Java
-- REST API для синхронизации всех частей
-- Полная CRM система (сотрудники, финансы, материалы)
+### 🔗 Демо и ссылки
+
+- 🌐 **Сайт (витрина):** [https://kovka-laravel.itsanek.ru](https://kovka-laravel.itsanek.ru)
+- 🌐 **Админка/CRM:** [https://kovka-laravel.itsanek.ru/admin](https://kovka-laravel.itsanek.ru/admin)
+- 📱 **RuStore:** [https://www.rustore.ru/catalog/app/com.example.kovka](https://www.rustore.ru/catalog/app/com.example.kovka)
+- 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-laravel-android
+
+#### 🔑 Единый доступ для тестирования
+
+> Используется для входа в **Админку/CRM** и **мобильное приложение**
+
+| Роль | Логин | Пароль |
+| :--- | :--- | :--- |
+| Администратор | `admin@kovka.com` | `12345678` |
+| Рабочий | `employee@kovka.com` | `12345678` |
 
 ---
 
@@ -82,7 +90,14 @@
 
 </details>
 
-</details>
+---
+
+### 🎯 Что сделано:
+- Полноценный интернет-магазин (каталог, заказы, корзина)
+- Админ-панель + CRM для управления бизнесом (Filament 5)
+- Мобильное приложение-админка на Java
+- REST API для синхронизации всех частей
+- Полная CRM система (сотрудники, финансы, материалы)
 
 ---
 
@@ -94,24 +109,6 @@
 | **Frontend** | Tailwind CSS, Alpine.js, Vite |
 | **Mobile** | Java (Android), Retrofit, REST API |
 | **База данных** | MySQL |
-
----
-
-### 🔗 Демо и ссылки
-
-- 🌐 **Сайт (витрина):** [https://kovka-laravel.itsanek.ru](https://kovka-laravel.itsanek.ru)
-- 🌐 **Админка/CRM:** [https://kovka-laravel.itsanek.ru/admin](https://kovka-laravel.itsanek.ru/admin)
-- 📱 **RuStore:** [https://www.rustore.ru/catalog/app/com.example.kovka](https://www.rustore.ru/catalog/app/com.example.kovka)
-- 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-laravel-android
-
-#### 🔑 Единый доступ для тестирования
-
-> Используется для входа в **Админку/CRM** и **мобильное приложение**
-
-| Роль | Логин | Пароль |
-| :--- | :--- | :--- |
-| Администратор | `admin@kovka.com` | `12345678` |
-| Рабочий | `employee@kovka.com` | `12345678` |
 
 ---
 

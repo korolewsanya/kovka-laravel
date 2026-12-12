@@ -99,9 +99,9 @@
 
 ### 🔗 Демо и ссылки
 
-- 🌐 **Сайт (витрина):** [ваш-домен.ru](https://ваш-домен.ru)
-- 🌐 **Админка/CRM:** [ваш-домен.ru/admin](https://ваш-домен.ru/admin)
-- 📱 **Google Play:** [ссылка на приложение](https://play.google.com/store/apps/details?id=ваш.package)
+- 🌐 **Сайт (витрина):** [https://kovka-laravel.itsanek.ru](https://kovka-laravel.itsanek.ru)
+- 🌐 **Админка/CRM:** [https://kovka-laravel.itsanek.ru/admin](https://kovka-laravel.itsanek.ru/admin)
+- 📱 **RuStore:** [ссылка на приложение](https://www.rustore.ru/catalog/app/com.example.kovka)
 - 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-laravel-android
 
 #### 🔑 Единый доступ для тестирования

@@ -14,10 +14,16 @@
 
 ---
 
+### 📌 О проекте
+
+> **MVP (минимально жизнеспособный продукт)** демонстрирует полный цикл разработки и внедрения на современном стеке (Laravel, Livewire, Filament). Проект разработан, спроектирован и реализован полностью самостоятельно: от идеи до размещения на хостинге и публикации мобильного приложения в RuStore, включая отрисовку изображений для каталога. Может быть легко масштабирован и адаптирован под реальные задачи бизнеса.
+
+---
+
 ### 📊 Статус проекта:
+
 ✅ Сайт с админкой и CRM установлены на **хостинге** и доступны онлайн  
 ✅ Мобильное приложение опубликовано в **RuStore**   
-✅ **Готов к внедрению** — может быть адаптирован для реального бизнеса  
 
 ---
 
@@ -26,7 +32,7 @@
 - 🌐 **Сайт (витрина):** [https://kovka-laravel.itsanek.ru](https://kovka-laravel.itsanek.ru)
 - 🌐 **Админка/CRM:** [https://kovka-laravel.itsanek.ru/admin](https://kovka-laravel.itsanek.ru/admin)
 - 📱 **RuStore:** [https://www.rustore.ru/catalog/app/com.example.kovka](https://www.rustore.ru/catalog/app/com.example.kovka)
-- 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-laravel-android
+- 📂 **GitHub (приложение):** [https://github.com/korolewsanya/kovka-laravel-android](https://github.com/korolewsanya/kovka-laravel-android)
 
 #### 🔑 Единый доступ для тестирования
 
@@ -109,11 +115,5 @@
 | **Frontend** | Tailwind CSS, Alpine.js, Vite |
 | **Mobile** | Java (Android), Retrofit, REST API |
 | **База данных** | MySQL |
-
----
-
-### 📌 О проекте
-
-> Проект разработан как портфолио-решение для демонстрации навыков разработки и внедрения. Может быть адаптирован под реальные задачи бизнеса.
 
 ---
